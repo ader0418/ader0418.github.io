@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>葉耀群 Yao-Chun Yeh | 主任檢察官</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;700&family=SF+Pro+Display:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Noto Sans TC", sans-serif; background-color: #ffffff; color: #1d1d1f; overflow-x: hidden; }
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 1.2s cubic-bezier(0.2, 0.8, 0.2, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .blob { position: absolute; width: 700px; height: 700px; background: radial-gradient(circle, rgba(0, 102, 204, 0.04) 0%, rgba(255, 255, 255, 0) 70%); filter: blur(80px); z-index: -1; animation: move 25s infinite alternate; }
+        @keyframes move { from { transform: translate(-15%, -15%); } to { transform: translate(15%, 15%); } }
+        .pub-list li { border-bottom: 1px solid #f5f5f7; padding: 1.5rem 0; transition: transform 0.3s ease; }
+        .pub-list li:hover { transform: translateX(10px); }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="blob" style="top: -200px; left: -100px;"></div>
+    
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-3xl border-b border-gray-100/50">
+        <div class="max-w-6xl mx-auto px-8 py-5 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter">YEH YAO-CHUN</span>
+            <div class="hidden md:flex space-x-12 text-[11px] font-semibold text-gray-400 uppercase tracking-[0.25em]">
+                <a href="#about" class="hover:text-black transition">About</a>
+                <a href="#expertise" class="hover:text-black transition">Expertise</a>
+                <a href="#publications" class="hover:text-black transition">Publications</a>
+                <a href="#lectures" class="hover:text-black transition">Lectures</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-48 pb-32 px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+            <div class="reveal">
+                <h2 class="text-blue-600 font-bold tracking-[0.4em] text-[10px] uppercase mb-10">Head Prosecutor & Legal Expert</h2>
+                <h1 class="text-6xl md:text-7xl font-bold tracking-tight mb-12 leading-[1.05]">在數據中，<br><span class="text-gray-200">看見真相。</span></h1>
+                <div class="space-y-4 text-[17px] text-gray-500 font-light border-l border-gray-100 pl-8 ml-1">
+                    <p>國立臺北大學法律學系碩士</p>
+                    <p>私立東吳大學會計學系碩士</p>
+                    <p>日本早稻田大學訪問學者</p>
+                </div>
+            </div>
+            <div class="relative reveal flex justify-center">
+                <div class="w-full max-w-md rounded-[3.5rem] overflow-hidden shadow-2xl">
+                    <img src="https://drive.google.com/thumbnail?id=1yTOgds2rYbNmEIHY1XLrDS40wgC0Lh8E&sz=w1000" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 專長領域 -->
+    <section id="expertise" class="py-32 bg-[#fbfbfd]">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="reveal">
+                    <h3 class="text-4xl font-bold mb-12">核心專業。</h3>
+                    <div class="space-y-6">
+                        <div class="p-8 bg-white rounded-3xl shadow-sm border border-gray-50">
+                            <h4 class="text-xl font-bold mb-2">證券交易法與金融犯罪</h4>
+                            <p class="text-gray-400 font-light">結合會計師視角與法律偵查，深度解析財報不實與金融犯罪。</p>
+                        </div>
+                        <div class="p-8 bg-white rounded-3xl shadow-sm border border-gray-50">
+                            <h4 class="text-xl font-bold mb-2">詐欺與洗錢防制</h4>
+                            <p class="text-gray-400 font-light">針對虛擬資產犯罪與企業誠信治理提供專業偵查與對策。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800" class="rounded-3xl shadow-lg h-96 w-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 著作 Section -->
+    <section id="publications" class="py-32 px-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex items-center gap-6 mb-16 reveal">
+                <h3 class="text-4xl font-bold">著作與研究成果</h3>
+                <div class="h-px bg-gray-200 flex-grow"></div>
+            </div>
+            <ul class="pub-list reveal">
+                <li>
+                    <span class="text-blue-600 text-xs font-bold mb-2 block uppercase">Academic Journal 2026</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">永續資訊不實之刑事責任──以證券交易法財報不實規範為中心</h4>
+                    <p class="text-gray-400 text-sm">發表於 月旦財稅實務釋評 2026.02 (74期)</p>
+                </li>
+                <li>
+                    <span class="text-blue-600 text-xs font-bold mb-2 block uppercase">Case Study 2026</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">公司之財報不實刑事責任──評最高法院111年度台上字第4947號刑事判決</h4>
+                    <p class="text-gray-400 text-sm">發表於 月旦會計實務研究 2026.04 (100期)</p>
+                </li>
+                <li>
+                    <span class="text-slate-400 text-xs font-bold mb-2 block uppercase">Master Thesis (NTPU)</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">海事貨損索賠舉證責任分配之研究─以貨物照管義務、適航性義務與法定免責事由為中心</h4>
+                    <p class="text-gray-400 text-sm">國立臺北大學法律學系碩士論文</p>
+                </li>
+                <li>
+                    <span class="text-slate-400 text-xs font-bold mb-2 block uppercase">Master Thesis (SCU)</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">證券交易法財報不實重大性之判斷標準 ―以我國最高法院刑事判決分析為中心</h4>
+                    <p class="text-gray-400 text-sm">私立東吳大學會計學系碩士論文</p>
+                </li>
+                <li>
+                    <span class="text-slate-400 text-xs font-bold mb-2 block uppercase">Judicial Publication</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">論收養之效力</h4>
+                    <p class="text-gray-400 text-sm">司法新聲 2008.05 (72號)</p>
+                </li>
+                <li>
+                    <span class="text-slate-400 text-xs font-bold mb-2 block uppercase">International / Co-author</span>
+                    <h4 class="text-xl font-semibold mb-2 italic">日本檢察實務 (合著) & 檢察講義案 (合譯)</h4>
+                    <p class="text-gray-400 text-sm">2026.04 出版及日文專業論壇發表</p>
+                </li>
+                <li>
+                    <a href="https://www.keiben-oasis.com/11235" target="_blank" class="text-blue-500 hover:underline text-sm">
+                        <i class="fas fa-link mr-2"></i>台湾司法修習の現状 (刑事弁護オアシス)
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 講座資歷 -->
+    <section id="lectures" class="py-32 px-8 bg-[#f5f5f7]">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold mb-16 text-center">講座資歷</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                <div class="p-10 bg-white rounded-3xl shadow-sm hover:shadow-md transition">
+                    <i class="fas fa-university text-blue-600 mb-6 text-2xl"></i>
+                    <h4 class="font-bold text-lg mb-4">司法與學務</h4>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>法務部司法官學院</li>
+                        <li>法務部財務金融專業課程</li>
+                        <li>台灣大學等大專院校</li>
+                    </ul>
+                </div>
+                <div class="p-10 bg-white rounded-3xl shadow-sm hover:shadow-md transition">
+                    <i class="fas fa-chart-line text-blue-600 mb-6 text-2xl"></i>
+                    <h4 class="font-bold text-lg mb-4">金融與專業機構</h4>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>證券暨期貨市場發展基金會</li>
+                        <li>金融法制暨犯罪防制中心</li>
+                        <li>會計師公會聯合會</li>
+                        <li>法治會計學會</li>
+                    </ul>
+                </div>
+                <div class="p-10 bg-white rounded-3xl shadow-sm hover:shadow-md transition">
+                    <i class="fas fa-hospital text-blue-600 mb-6 text-2xl"></i>
+                    <h4 class="font-bold text-lg mb-4">醫療風險管理</h4>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li>臺北榮民總醫院</li>
+                        <li>臺大醫院</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center text-gray-300 text-[10px] font-bold tracking-[0.4em] uppercase">
+            <p>© 2026 Yao-Chun Yeh · Prosecutor & Researcher</p>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
